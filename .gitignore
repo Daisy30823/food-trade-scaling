@@ -1,0 +1,19 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Raw source archive (obtain separately from FAOSTAT; never commit)
+data/raw/
+*.zip
+
+# Regenerated analysis outputs, caches, and logs
+work/
+outputs*/
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
